@@ -1,0 +1,6 @@
+Ahmet#25#8500#A
+Ayşe#32#4000#A
+Mehmet#40#300#B
+Elif#29#1000#B
+Ali#50#2000#C
+Zeynep#23#5000#C
